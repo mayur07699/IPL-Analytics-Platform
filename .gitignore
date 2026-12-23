@@ -1,0 +1,16 @@
+__pycache__/
+.venv*/
+venv/
+*.py[cod]
+*.log
+logs/
+.env*
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+ipl_prediction_project/backend/temp_data/
+ipl_prediction_project/data/ipl_ball_by_ball.csv
+ipl_prediction_project/data/processed_ipl_ball_by_ball.csv
+pythonmlproject/IPL.csv
+pythonmlproject/data/raw/
